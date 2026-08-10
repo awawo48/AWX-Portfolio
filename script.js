@@ -176,6 +176,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
                 const filter = tab.dataset.filter;
 
+                // Update tab descriptions
+                const tabDescs = document.querySelectorAll('.work-tab-desc__text');
+                tabDescs.forEach(desc => desc.classList.remove('active'));
+                const activeDesc = document.querySelector('.work-tab-desc__text--' + filter);
+                if (activeDesc) activeDesc.classList.add('active');
+
                 workItems.forEach(item => {
                     if (filter === 'all' || item.dataset.category === filter) {
                         item.classList.remove('work-item--hidden');

@@ -1864,4 +1864,204 @@ select.contact__form-input {
     to { transform: rotate(360deg); }
 }
 
+/* ---------- Problem Section ---------- */
+.problem {
+    padding: var(--section-padding) 0;
+    position: relative;
+    overflow: hidden;
+}
 
+.problem::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--border-color), transparent);
+}
+
+.problem__headline {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    line-height: 1.2;
+}
+
+.problem__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-top: 3rem;
+    align-items: start;
+}
+
+.problem__text {
+    color: var(--text-secondary);
+    font-size: 1.05rem;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+}
+
+.problem__text:last-child {
+    margin-bottom: 0;
+    color: var(--text-primary);
+    font-weight: 500;
+}
+
+.problem__stats {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.problem__stat {
+    padding: 2rem;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    background: var(--gradient-card);
+    transition: border-color var(--transition-base), transform var(--transition-base);
+}
+
+.problem__stat:hover {
+    border-color: var(--border-hover);
+    transform: translateY(-2px);
+}
+
+.problem__stat-number {
+    display: block;
+    font-family: var(--font-display);
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+    font-weight: 800;
+    line-height: 1;
+    margin-bottom: 0.5rem;
+    background: var(--gradient-accent);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.problem__stat-label {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.problem__solution {
+    margin-top: 4rem;
+    padding-top: 3rem;
+    border-top: 1px solid var(--border-color);
+    max-width: 720px;
+}
+
+.problem__solution-title {
+    font-family: var(--font-display);
+    font-size: clamp(1.4rem, 3vw, 2rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 1.25rem;
+    line-height: 1.3;
+}
+
+.problem__solution-text {
+    color: var(--text-secondary);
+    font-size: 1.05rem;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+.problem__cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+@media (max-width: 768px) {
+    .problem__grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .problem__stats {
+        flex-direction: row;
+        gap: 1rem;
+    }
+
+    .problem__stat {
+        flex: 1;
+        padding: 1.25rem;
+    }
+
+    .problem__stat-number {
+        font-size: 2rem;
+    }
+
+    .problem__solution {
+        margin-top: 2.5rem;
+        padding-top: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .problem__stats {
+        flex-direction: column;
+    }
+}
+
+/* ---------- Work Tab Descriptions ---------- */
+.work-tab-desc {
+    text-align: center;
+    margin-bottom: 2.5rem;
+    min-height: 1.5em;
+    position: relative;
+}
+
+.work-tab-desc__text {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    max-width: 600px;
+    margin: 0 auto;
+    display: none;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.work-tab-desc__text.active {
+    display: block;
+    opacity: 1;
+}
+
+/* ---------- Contact Dual CTA ---------- */
+.contact__dual-cta {
+    display: flex;
+    gap: 1rem;
+    margin: 2rem 0 2.5rem;
+    flex-wrap: wrap;
+}
+
+.contact__cta-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.875rem 1.5rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    border-radius: var(--radius-full);
+    transition: all var(--transition-base);
+}
+
+.contact__cta-btn svg {
+    flex-shrink: 0;
+}
+
+@media (max-width: 480px) {
+    .contact__dual-cta {
+        flex-direction: column;
+    }
+
+    .contact__cta-btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
