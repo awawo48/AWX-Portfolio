@@ -284,6 +284,15 @@ strong {
     gap: 24px;
 }
 
+.grid > *,
+.profile > *,
+.hero__grid > *,
+.edu-layout > *,
+.contact-grid > *,
+.radar-wrap > * {
+    min-width: 0;
+}
+
 .grid-2 {
     grid-template-columns: repeat(2, 1fr);
 }
@@ -821,9 +830,11 @@ strong {
 }
 
 .btn--sm {
-    height: 36px;
-    padding: 0 16px;
+    min-height: 36px;
+    height: auto;
+    padding: 8px 14px;
     font-size: 13px;
+    white-space: nowrap;
 }
 
 .btn[disabled] {
