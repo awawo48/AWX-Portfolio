@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photography — ‘Aqiil · AWX Visual</title>
+  <meta name="description" content="Event and portrait photography by Aqiil (AWX Visual) shot on Sony A6400: Convocation, HIMSAK Leadership and MHS UTeM.">
+  <link rel="icon" href="assets/img/logo-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="photo">
+
+  <main id="main">
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="container">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="index.html">01 Opening</a><span>/</span><span aria-current="page">06 Photography</span>
+        </nav>
+        <span class="eyebrow">Scene 06 · Photography · Contact Sheet</span>
+        <h1 class="display h1">Event &amp; portrait photography</h1>
+        <p class="lead">Selected stills shot on Sony A6400 across convocation portraits, HIMSAK Leadership and MHS UTeM. Filter by set or select any frame to inspect full-screen.</p>
+        <div class="page-hero__meta">
+          <span>Frames: <b>17</b></span>
+          <span>Sets: <b>Convocation · HIMSAK Leadership · MHS UTeM</b></span>
+          <span>Camera: <b>Sony A6400</b></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SHEET GALLERY -->
+    <section class="section">
+      <div class="container">
+        <div class="toolbar" data-hci="Category filter + Contact sheet density|Filter stills by event set with live counts and switch between 3-column and 2-column contact-sheet layouts.">
+          <div class="toolbar__filters" id="photoFilters" role="toolbar" aria-label="Filter photos by set"></div>
+          <div class="toolbar__right">
+            <div class="seg" id="photoCols" role="group" aria-label="Grid density">
+              <button type="button" data-cols="3" aria-pressed="true" title="3 columns" aria-label="3 columns">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="5" height="18" rx="1"/><rect x="9.5" y="3" width="5" height="18" rx="1"/><rect x="16" y="3" width="5" height="18" rx="1"/></svg>
+              </button>
+              <button type="button" data-cols="2" aria-pressed="false" title="2 columns" aria-label="2 columns">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="18" rx="1"/><rect x="13" y="3" width="8" height="18" rx="1"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="results-note" id="photoNote" aria-live="polite"></div>
+
+        <!-- Photo contact sheet injected by main.js -->
+        <div class="gallery" id="gallery" data-hci="Quiet chrome, full-colour frames|Borderless dark contact-sheet framing lets the lighting and colour of each photograph carry the screen."></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FULL-SCREEN LIGHTBOX -->
+  <div class="overlay lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <div class="lightbox__stage">
+      <button class="icon-btn lightbox__close" data-close aria-label="Close viewer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <button class="icon-btn lightbox__nav lightbox__nav--prev" id="lbPrev" aria-label="Previous photo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+      </button>
+      <figure class="lightbox__figure">
+        <img id="lbImg" src="" alt="">
+        <figcaption class="lightbox__bar">
+          <span id="lbTitle"></span>
+          <span class="mono small muted" id="lbMeta"></span>
+        </figcaption>
+      </figure>
+      <button class="icon-btn lightbox__nav lightbox__nav--next" id="lbNext" aria-label="Next photo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

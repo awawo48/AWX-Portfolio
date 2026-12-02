@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Works Produced — ‘Aqiil · AWX Visual</title>
+  <meta name="description" content="Compilation of works produced by Aqiil at UTeM, Polytechnic and as a freelance video editor: short films, documentaries, awareness campaigns and brand reels.">
+  <link rel="icon" href="assets/img/logo-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="works">
+
+  <main id="main">
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="container">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="index.html">01 Opening</a><span>/</span><span aria-current="page">04 Works Produced</span>
+        </nav>
+        <span class="eyebrow">Scene 04 · Works Produced · Media Bin</span>
+        <h1 class="display h1">Every cut in the bin</h1>
+        <p class="lead">A compilation of films, documentaries, awareness campaigns and social series produced across UTeM, Polytechnic, and freelance commissions. Filter by category, search by tool or client, or select any clip to screen it.</p>
+        <div class="page-hero__meta">
+          <span>Clips in bin: <b>09</b></span>
+          <span>Categories: <b>Films · Documentary · Product Promo · Campus &amp; Events</b></span>
+          <span>Tip: <b>Select a clip to open the screening room</b></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEDIA BIN -->
+    <section class="section">
+      <div class="container">
+        <!-- Sticky filter / search / view toolbar -->
+        <div class="toolbar" data-hci="Faceted filtering + Recognition over recall|Visitors filter by category chip (with live counts), search by keyword, or switch between thumbnail grid and metadata list view without reloading.">
+          <div class="toolbar__filters" id="filters" role="toolbar" aria-label="Filter works by category"></div>
+          <div class="toolbar__right">
+            <label class="field-search" aria-label="Search works">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <input type="search" id="q" placeholder="Search works" autocomplete="off">
+            </label>
+            <div class="seg" role="group" aria-label="Layout view">
+              <button type="button" data-view="grid" aria-pressed="true" title="Grid view" aria-label="Grid view">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+              </button>
+              <button type="button" data-view="list" aria-pressed="false" title="List view" aria-label="List view">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="results-note" id="resultsNote" aria-live="polite"></div>
+
+        <!-- Project cards injected by main.js -->
+        <div class="bin" id="bin" data-hci="Consistent card anatomy|Every clip card shows poster, category badge, runtime timecode, title, 1-sentence logline and tool tags in the exact same positions."></div>
+
+        <div class="empty-state" id="empty">
+          <p style="margin-bottom:12px">No clips in the bin match that filter.</p>
+          <button class="btn btn--ghost btn--sm" id="clearFilters" type="button">Reset filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORKFLOW OVERVIEW -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="panel reveal">
+          <div class="panel__bar"><span>Post-production steps</span><span>How I work</span></div>
+          <div class="panel__body grid grid-4">
+            <div>
+              <div class="mono small muted">01 · Selects</div>
+              <h3 style="margin:6px 0">Sorting footage</h3>
+              <p class="small muted">Organising clips into bins and picking the best takes before starting the edit.</p>
+            </div>
+            <div>
+              <div class="mono small muted">02 · Rough cut</div>
+              <h3 style="margin:6px 0">Pacing</h3>
+              <p class="small muted">Building a clear opening hook for social videos, or slower pacing for short films.</p>
+            </div>
+            <div>
+              <div class="mono small muted">03 · Colour &amp; audio</div>
+              <h3 style="margin:6px 0">Grading &amp; mix</h3>
+              <p class="small muted">Grading S-Log3 footage in DaVinci Resolve and cleaning up dialogue, room tone and sound effects.</p>
+            </div>
+            <div>
+              <div class="mono small muted">04 · Export</div>
+              <h3 style="margin:6px 0">Final files</h3>
+              <p class="small muted">Exporting 9:16 vertical cuts with captions or 16:9 versions checked on both phone and desktop.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SCREENING ROOM MODAL -->
+  <div class="overlay modal" id="workModal" role="dialog" aria-modal="true" aria-label="Screening room">
+    <div class="dialog" style="position:relative">
+      <button class="icon-btn modal__close" data-close aria-label="Close player">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="modal__media" id="modalMedia"></div>
+      <div class="modal__info" id="modalInfo"></div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

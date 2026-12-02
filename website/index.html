@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>‘Aqiil · AWX Visual — Video Editor &amp; Filmmaker</title>
+  <meta name="description" content="Portfolio of Aqiil (AWX Visual), video editor and filmmaker in Kelantan and UTeM Melaka, Malaysia.">
+  <link rel="icon" href="assets/img/logo-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+
+  <!-- Clapperboard intro (plays once per session, skippable) -->
+  <div class="slate" id="slate" role="dialog" aria-label="Intro slate">
+    <div class="slate__board">
+      <div class="slate__clap"></div>
+      <div class="slate__body">
+        <div class="full"><span>Production</span>AWX Visual · Digital Portfolio</div>
+        <div><span>Director</span>‘Aqiil</div>
+        <div><span>Camera</span>Sony α · 24 fps</div>
+        <div><span>Scene</span>01 / 08</div>
+        <div><span>Take</span>01</div>
+      </div>
+    </div>
+    <button class="slate__skip" id="slateSkip">Skip intro →</button>
+  </div>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="reveal" data-hci="Visual hierarchy|One serif headline, one short bio, one primary action and one secondary action.">
+          <span class="eyebrow">‘Aqiil · AWX Visual · Open to internship &amp; freelance</span>
+          <h1 class="display h1 hero__title">
+            Video editor and filmmaker cutting narrative shorts and brand reels
+          </h1>
+          <p class="lead">
+            Based in Kelantan and studying Software Engineering at <b>Universiti Teknikal Malaysia Melaka (UTeM)</b>. Three years of editing short films, documentaries and product promotion videos across DaVinci Resolve, Premiere Pro and CapCut.
+          </p>
+          <p class="hero__roles">Video editor · Videographer · Colourist · Scriptwriter · Graphic designer</p>
+          <div class="btn-row" data-hci="Fitts's Law &amp; primary vs secondary CTA|Two 44px actions: an off-white primary button and a quiet raised secondary button.">
+            <a class="btn btn--primary" href="works.html">Watch my work <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn--ghost" href="contact.html">Get in touch</a>
+          </div>
+          <div class="hero__stats" data-hci="Chunking|Three tabular proof figures grouped in one row so recruiters can scan my track record at a glance.">
+            <div>
+              <div class="stat__num"><span data-count="50">50</span>+</div>
+              <div class="stat__label">Projects delivered since 2022</div>
+            </div>
+            <div>
+              <div class="stat__num"><span data-count="3">3</span>+ yrs</div>
+              <div class="stat__label">Commercial &amp; narrative editing</div>
+            </div>
+            <div>
+              <div class="stat__num">Top <span data-count="10">10</span></div>
+              <div class="stat__label">of 121 · Kuman Pictures (MIFFest)</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Moment 1: Program Monitor -->
+        <div class="panel monitor reveal" data-delay="1" data-hci="Editing-suite metaphor|The portrait sits inside a Program Monitor with safe-area guides, timecode and a Rec.709 / Monochrome LUT toggle.">
+          <div class="panel__bar">
+            <span class="panel__dots"><i></i><i></i><i></i></span>
+            <span>Program: Aqiil_Portrait.mov</span>
+            <span>1080×1350 · 24fps</span>
+          </div>
+          <div class="monitor__screen">
+            <img id="monImg" src="assets/img/profile.jpg" alt="Aqiil holding a rigged Sony Alpha camera with lenses on the table">
+            <div class="monitor__safe"></div>
+            <div class="monitor__hud monitor__hud--top"><span><i class="rec__dot"></i>Rec · S-Log3</span><span>ISO 800 · f/1.8</span></div>
+            <div class="monitor__hud monitor__hud--bottom"><span>‘Aqiil · @awx_visual</span><span>Kelantan → Melaka</span></div>
+          </div>
+          <div class="monitor__controls">
+            <div style="display:flex;gap:4px">
+              <button class="icon-btn" id="monPlay" data-tip="Open Works" aria-label="Open Works"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg></button>
+              <button class="icon-btn" id="monGrade" data-tip="Toggle B&amp;W LUT" aria-label="Toggle monochrome grade" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 3v18"/></svg></button>
+            </div>
+            <span class="mono small muted">Drag playhead or press <span class="kbd">1</span>–<span class="kbd">8</span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE INDEX (overview of all 8 pages) -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Timeline · 8 scenes</span>
+          <h2 class="display h2">Browse by scene</h2>
+          <p class="lead">Each page is a clip on the timeline bar at the bottom. Click a clip, drag the playhead, or use keys 1 to 8.</p>
+        </div>
+
+        <div class="scenes-grid" data-hci="Information organisation &amp; scent|Every page is previewed as a card with its scene number, clear title and a one-line summary, with varied row widths (2-up, asymmetric 4+2, 3-up) and zero empty gaps.">
+          <a class="scene-card scene-card--half reveal" href="about.html">
+            <div class="scene-card__bg"><img src="assets/img/about_portrait.jpg" alt="" loading="lazy" style="object-position:center 20%"></div>
+            <span class="scene-card__no">Scene 02 · Profile</span>
+            <span class="scene-card__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <h3>Personal &amp; Contact Details</h3>
+            <p>Background, software stack, camera gear, languages and a printable CV.</p>
+          </a>
+
+          <a class="scene-card scene-card--half reveal" data-delay="1" href="education.html">
+            <div class="scene-card__bg"><img src="assets/img/academic_hero.jpg" alt="" loading="lazy" style="object-position:center 25%"></div>
+            <span class="scene-card__no">Scene 03 · Academics</span>
+            <span class="scene-card__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <h3>Academic History</h3>
+            <p>Software Engineering at UTeM, Diploma in IT (DDT) and AVA Club Chief Editor at PSMZA, plus freelance work.</p>
+          </a>
+
+          <a class="scene-card scene-card--wide reveal" data-delay="2" href="works.html">
+            <div class="scene-card__bg"><img src="assets/img/delivery_thumb.jpg" alt="" loading="lazy" style="object-position:center"></div>
+            <span class="scene-card__no">Scene 04 · Media Bin · 9 projects</span>
+            <span class="scene-card__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <h3>Works Produced</h3>
+            <p>Short horror films, a documentary at PEKAYATIM Kelantan, a TNB energy-saving video, and product promotion videos for AlBanna Academy and BeDaie.</p>
+          </a>
+
+          <a class="scene-card reveal" href="case-study.html">
+            <div class="scene-card__bg"><img src="assets/img/miffest.jpg" alt="" loading="lazy" style="object-position:center 20%"></div>
+            <span class="scene-card__no">Scene 05 · Deep Dive</span>
+            <span class="scene-card__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <h3>Case Study: Delivery</h3>
+            <p>How I made a solo Screenlife horror short for the Kuman Pictures Challenge (MIFFest Top 10 of 121).</p>
+          </a>
+
+          <a class="scene-card reveal" data-delay="1" href="photography.html">
+            <div class="scene-card__bg"><img src="assets/img/gallery/mhs/_DSC6990.jpg" alt="" loading="lazy" style="object-position:center"></div>
+            <span class="scene-card__no">Scene 06 · Photography · 17 frames</span>
+            <span class="scene-card__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <h3>Photography</h3>
+            <p>Convocation portraits, HIMSAK Leadership and MHS UTeM event stills shot on Sony A6400.</p>
+          </a>
+
+          <a class="scene-card reveal" data-delay="2" href="qualities.html">
+            <div class="scene-card__bg"><img src="assets/img/qualities_bts.jpg" alt="" loading="lazy" style="object-position:center 25%"></div>
+            <span class="scene-card__no">Scene 07 · Mixer</span>
+            <span class="scene-card__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <h3>Personal Qualities</h3>
+            <p>How I handle deadlines, direction and client feedback, laid out as a six-channel audio mixer.</p>
+          </a>
+
+          <a class="scene-card reveal" data-delay="3" href="contact.html">
+            <span class="scene-card__no">Scene 08 · Export</span>
+            <span class="scene-card__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <h3>Contact &amp; Hire</h3>
+            <p>Send a project brief or internship inquiry in three short steps, or message me on WhatsApp.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED WORK PREVIEW -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="panel reveal">
+          <div class="panel__bar"><span>Featured cut · Top 10 out of 121 competitors</span><span>Scene 05 preview</span></div>
+          <div class="panel__body grid grid-2" style="align-items:center;gap:32px">
+            <div style="border-radius:var(--r-sm);overflow:hidden;aspect-ratio:16/9;background:#000">
+              <img src="assets/img/delivery_thumb.jpg" alt="Thumbnail for the short horror film Delivery" style="width:100%;height:100%;object-fit:cover;object-position:center" loading="lazy">
+            </div>
+            <div class="grid" style="gap:16px">
+              <span class="tag tag--accent" style="justify-self:start">Short film · Horror &amp; suspense</span>
+              <h2 class="display h2">Delivery</h2>
+              <p class="muted">I wrote, filmed and edited this short film on my own. It was selected for the <b>top 10 out of 121 competitors</b>. See how the pacing, sound design and low-light colour grade came together.</p>
+              <div class="btn-row">
+                <a class="btn btn--primary btn--sm" href="case-study.html">Read the breakdown <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                <a class="btn btn--ghost btn--sm" href="works.html#delivery">Watch the film</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
