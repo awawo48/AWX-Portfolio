@@ -345,7 +345,7 @@
         { group: 'Actions', label: 'Toggle Director\'s notes', icon: I.comment, key: 'C', run: toggleCommentary, kw: 'notes ux design commentary' },
         { group: 'Actions', label: 'Copy email address', icon: I.copy, run: () => copyText(OWNER.email, 'Email copied: ' + OWNER.email), kw: 'email mail contact copy' },
         { group: 'Actions', label: 'Chat on WhatsApp', icon: I.wa, run: () => open(OWNER.wa, '_blank'), kw: 'whatsapp phone chat message' },
-        { group: 'Actions', label: 'Print / save CV as PDF', icon: I.print, run: () => pageId === 'about' ? print() : go('about.html#print'), kw: 'cv resume pdf print download' },
+        { group: 'Actions', label: 'View / Print unified CV (PDF)', icon: I.print, run: () => go('cv.html'), kw: 'cv resume pdf print download' },
         { group: 'Actions', label: 'Back to top', icon: I.up, key: 'Home', run: () => scrollTo({ top: 0, behavior: 'smooth' }), kw: 'top scroll up' },
         { group: 'Actions', label: 'Keyboard shortcuts', icon: I.help, key: '?', run: () => openOverlay('help'), kw: 'help keys shortcuts' }
     ];
