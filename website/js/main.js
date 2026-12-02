@@ -896,23 +896,23 @@ ${w.playlist ? `<div><div class="eyebrow" style="margin-bottom:8px">Clips in thi
 
     /* ---- PHOTOGRAPHY GALLERY + LIGHTBOX ---- */
     const PHOTOS = [
-        { src: 'assets/img/gallery/convo/_DSC6821.jpg', cat: 'convo', set: 'Convocation', title: 'Convocation portrait 01' },
-        { src: 'assets/img/gallery/convo/_DSC6837.jpg', cat: 'convo', set: 'Convocation', title: 'Convocation portrait 02' },
-        { src: 'assets/img/gallery/convo/_DSC6849.jpg', cat: 'convo', set: 'Convocation', title: 'Convocation portrait 03' },
-        { src: 'assets/img/gallery/convo/_DSC6857.jpg', cat: 'convo', set: 'Convocation', title: 'Convocation portrait 04' },
+        { src: 'assets/img/gallery/convo/convo_1.jpg', cat: 'convo', set: 'Convocation', title: 'Convocation portrait 01' },
+        { src: 'assets/img/gallery/convo/convo_2.jpg', cat: 'convo', set: 'Convocation', title: 'Convocation portrait 02' },
+        { src: 'assets/img/gallery/convo/convo_3.jpg', cat: 'convo', set: 'Convocation', title: 'Convocation portrait 03' },
+        { src: 'assets/img/gallery/convo/convo_4.jpg', cat: 'convo', set: 'Convocation', title: 'Convocation portrait 04' },
         { src: 'assets/img/gallery/himsak/himsak_1.jpg', cat: 'himsak', set: 'HIMSAK Leadership', title: 'HIMSAK Leadership 01' },
         { src: 'assets/img/gallery/himsak/himsak_2.jpg', cat: 'himsak', set: 'HIMSAK Leadership', title: 'HIMSAK Leadership 02' },
         { src: 'assets/img/gallery/himsak/himsak_3.jpg', cat: 'himsak', set: 'HIMSAK Leadership', title: 'HIMSAK Leadership 03' },
         { src: 'assets/img/gallery/himsak/himsak_4.jpg', cat: 'himsak', set: 'HIMSAK Leadership', title: 'HIMSAK Leadership 04' },
-        { src: 'assets/img/gallery/mhs/_DSC6990.jpg', cat: 'mhs', set: 'MHS UTeM', title: 'MHS UTeM 01' },
-        { src: 'assets/img/gallery/mhs/_DSC7118.jpg', cat: 'mhs', set: 'MHS UTeM', title: 'MHS UTeM 02' },
-        { src: 'assets/img/gallery/mhs/_DSC7184.jpg', cat: 'mhs', set: 'MHS UTeM', title: 'MHS UTeM 03' },
-        { src: 'assets/img/gallery/mhs/_DSC7267.jpg', cat: 'mhs', set: 'MHS UTeM', title: 'MHS UTeM 04' },
-        { src: 'assets/img/gallery/mhs/_DSC7573.jpg', cat: 'mhs', set: 'MHS UTeM', title: 'MHS UTeM 05' },
-        { src: 'assets/img/gallery/mhs/_DSC8707.jpg', cat: 'mhs', set: 'MHS UTeM', title: 'MHS UTeM 06' },
-        { src: 'assets/img/gallery/mhs/_DSC8867.jpg', cat: 'mhs', set: 'MHS UTeM', title: 'MHS UTeM 07' },
-        { src: 'assets/img/gallery/mhs/_DSC8868.jpg', cat: 'mhs', set: 'MHS UTeM', title: 'MHS UTeM 08' },
-        { src: 'assets/img/gallery/mhs/_DSC9081.jpg', cat: 'mhs', set: 'MHS UTeM', title: 'MHS UTeM 09' }
+        { src: 'assets/img/gallery/mhs/mhs_1.jpg', cat: 'mhs', set: 'MHS UTeM', title: 'MHS UTeM 01' },
+        { src: 'assets/img/gallery/mhs/mhs_2.jpg', cat: 'mhs', set: 'MHS UTeM', title: 'MHS UTeM 02' },
+        { src: 'assets/img/gallery/mhs/mhs_3.jpg', cat: 'mhs', set: 'MHS UTeM', title: 'MHS UTeM 03' },
+        { src: 'assets/img/gallery/mhs/mhs_4.jpg', cat: 'mhs', set: 'MHS UTeM', title: 'MHS UTeM 04' },
+        { src: 'assets/img/gallery/mhs/mhs_5.jpg', cat: 'mhs', set: 'MHS UTeM', title: 'MHS UTeM 05' },
+        { src: 'assets/img/gallery/mhs/mhs_6.jpg', cat: 'mhs', set: 'MHS UTeM', title: 'MHS UTeM 06' },
+        { src: 'assets/img/gallery/mhs/mhs_7.jpg', cat: 'mhs', set: 'MHS UTeM', title: 'MHS UTeM 07' },
+        { src: 'assets/img/gallery/mhs/mhs_8.jpg', cat: 'mhs', set: 'MHS UTeM', title: 'MHS UTeM 08' },
+        { src: 'assets/img/gallery/mhs/mhs_9.jpg', cat: 'mhs', set: 'MHS UTeM', title: 'MHS UTeM 09' }
     ];
     const PHOTO_CATS = [['all', 'All'], ['convo', 'Convocation'], ['himsak', 'HIMSAK Leadership'], ['mhs', 'MHS UTeM']];
 
